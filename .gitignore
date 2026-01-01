@@ -1,0 +1,12 @@
+# Ignore Data
+data/
+*.gz
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore IDE settings
+.vscode/
+.idea/
